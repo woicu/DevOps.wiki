@@ -1,1 +1,1 @@
-![](https://c4.wallpaperflare.com/wallpaper/535/68/976/port-night-the-ship-a-container-ship-wallpaper-thumb.jpg)Welcome to the DevOps wiki!
+![](https://scontent-otp1-1.xx.fbcdn.net/v/t1.6435-9/60244151_283077045910418_465582628209164288_n.jpg)Welcome to the DevOps wiki!
